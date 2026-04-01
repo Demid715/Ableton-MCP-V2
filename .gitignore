@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+data/plugin_db.sqlite
+data/presets/
+data/chroma_db/
+temp/
+session_data/
+*.wav
+*.mp3
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+server_err.txt
+instructions for me/
+.mcp.json

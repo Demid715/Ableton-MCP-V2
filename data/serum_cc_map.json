@@ -1,0 +1,384 @@
+{
+  "plugin": "Serum",
+  "params": {
+    "Osc_A_Level": {
+      "cc": 2,
+      "position": 1
+    },
+    "Osc_A_Pan": {
+      "cc": 3,
+      "position": 2
+    },
+    "Osc_A_Oct": {
+      "cc": 4,
+      "position": 3
+    },
+    "Osc_A_Semi": {
+      "cc": 5,
+      "position": 4
+    },
+    "Osc_A_Fine": {
+      "cc": 6,
+      "position": 5
+    },
+    "Osc_A_Detune": {
+      "cc": 8,
+      "position": 7
+    },
+    "Osc_A_Blend": {
+      "cc": 9,
+      "position": 8
+    },
+    "Osc_A_Coarse": {
+      "cc": 12,
+      "position": 10
+    },
+    "Osc_A_WT_Pos": {
+      "cc": 13,
+      "position": 11
+    },
+    "Osc_A_Rand": {
+      "cc": 14,
+      "position": 12
+    },
+    "Osc_A_Phase": {
+      "cc": 15,
+      "position": 13
+    },
+    "Osc_B_Level": {
+      "cc": 16,
+      "position": 14
+    },
+    "Osc_B_Pan": {
+      "cc": 17,
+      "position": 15
+    },
+    "Osc_B_Oct": {
+      "cc": 18,
+      "position": 16
+    },
+    "Osc_B_Semi": {
+      "cc": 19,
+      "position": 17
+    },
+    "Osc_B_Fine": {
+      "cc": 20,
+      "position": 18
+    },
+    "Osc_B_Detune": {
+      "cc": 21,
+      "position": 20
+    },
+    "Osc_B_Blend": {
+      "cc": 22,
+      "position": 21
+    },
+    "Osc_B_Coarse": {
+      "cc": 23,
+      "position": 23
+    },
+    "Osc_B_WT_Pos": {
+      "cc": 24,
+      "position": 24
+    },
+    "Osc_B_Rand": {
+      "cc": 25,
+      "position": 25
+    },
+    "Osc_B_Phase": {
+      "cc": 26,
+      "position": 26
+    },
+    "Noise_Level": {
+      "cc": 27,
+      "position": 27
+    },
+    "Noise_Pan": {
+      "cc": 28,
+      "position": 30
+    },
+    "Noise_Rand": {
+      "cc": 29,
+      "position": 31
+    },
+    "Noise_Phase": {
+      "cc": 30,
+      "position": 32
+    },
+    "Sub_Level": {
+      "cc": 31,
+      "position": 33
+    },
+    "Sub_Pan": {
+      "cc": 33,
+      "position": 34
+    },
+    "Env1_Attack": {
+      "cc": 34,
+      "position": 35
+    },
+    "Env1_Hold": {
+      "cc": 35,
+      "position": 36
+    },
+    "Env1_Decay": {
+      "cc": 36,
+      "position": 37
+    },
+    "Env1_Sustain": {
+      "cc": 37,
+      "position": 38
+    },
+    "Env1_Release": {
+      "cc": 38,
+      "position": 39
+    },
+    "Filter_Cutoff": {
+      "cc": 39,
+      "position": 45
+    },
+    "Filter_Resonance": {
+      "cc": 40,
+      "position": 46
+    },
+    "Filter_Drive": {
+      "cc": 41,
+      "position": 47
+    },
+    "Filter_Fat": {
+      "cc": 42,
+      "position": 48
+    },
+    "Filter_Mix": {
+      "cc": 43,
+      "position": 49
+    },
+    "Filter_Pan": {
+      "cc": 44,
+      "position": 50
+    },
+    "Env2_Attack": {
+      "cc": 45,
+      "position": 51
+    },
+    "Env2_Hold": {
+      "cc": 46,
+      "position": 52
+    },
+    "Env2_Decay": {
+      "cc": 47,
+      "position": 53
+    },
+    "Env2_Sustain": {
+      "cc": 48,
+      "position": 54
+    },
+    "Env2_Release": {
+      "cc": 49,
+      "position": 55
+    },
+    "Env3_Attack": {
+      "cc": 50,
+      "position": 56
+    },
+    "Env3_Hold": {
+      "cc": 51,
+      "position": 57
+    },
+    "Env3_Decay": {
+      "cc": 52,
+      "position": 58
+    },
+    "Env3_Sustain": {
+      "cc": 53,
+      "position": 59
+    },
+    "Env3_Release": {
+      "cc": 54,
+      "position": 60
+    },
+    "LFO1_Rate": {
+      "cc": 55,
+      "position": 61
+    },
+    "LFO2_Rate": {
+      "cc": 56,
+      "position": 62
+    },
+    "LFO3_Rate": {
+      "cc": 57,
+      "position": 63
+    },
+    "LFO4_Rate": {
+      "cc": 58,
+      "position": 64
+    },
+    "Reverb_Mix": {
+      "cc": 59,
+      "position": 81
+    },
+    "Reverb_Size": {
+      "cc": 60,
+      "position": 82
+    },
+    "Reverb_PreDelay": {
+      "cc": 61,
+      "position": 83
+    },
+    "Reverb_LowCut": {
+      "cc": 62,
+      "position": 84
+    },
+    "Reverb_Damp": {
+      "cc": 63,
+      "position": 85
+    },
+    "Reverb_HighCut": {
+      "cc": 64,
+      "position": 86
+    },
+    "Reverb_Width": {
+      "cc": 65,
+      "position": 87
+    },
+    "EQ_Low_Freq": {
+      "cc": 66,
+      "position": 88
+    },
+    "EQ_High_Freq": {
+      "cc": 67,
+      "position": 89
+    },
+    "EQ_Low_Gain": {
+      "cc": 68,
+      "position": 92
+    },
+    "EQ_High_Gain": {
+      "cc": 69,
+      "position": 93
+    },
+    "Distortion_Mix": {
+      "cc": 70,
+      "position": 96
+    },
+    "Distortion_Drive": {
+      "cc": 71,
+      "position": 97
+    },
+    "Flanger_Mix": {
+      "cc": 72,
+      "position": 103
+    },
+    "Flanger_Rate": {
+      "cc": 73,
+      "position": 105
+    },
+    "Flanger_Depth": {
+      "cc": 74,
+      "position": 106
+    },
+    "Flanger_Feedback": {
+      "cc": 75,
+      "position": 107
+    },
+    "Phaser_Mix": {
+      "cc": 76,
+      "position": 109
+    },
+    "Phaser_Rate": {
+      "cc": 77,
+      "position": 111
+    },
+    "Phaser_Depth": {
+      "cc": 78,
+      "position": 112
+    },
+    "Phaser_Feedback": {
+      "cc": 79,
+      "position": 114
+    },
+    "Chorus_Mix": {
+      "cc": 80,
+      "position": 116
+    },
+    "Chorus_Rate": {
+      "cc": 81,
+      "position": 118
+    },
+    "Chorus_Delay1": {
+      "cc": 82,
+      "position": 119
+    },
+    "Chorus_Delay2": {
+      "cc": 83,
+      "position": 120
+    },
+    "Chorus_Depth": {
+      "cc": 84,
+      "position": 121
+    },
+    "Chorus_Feed": {
+      "cc": 85,
+      "position": 122
+    },
+    "Chorus_LPF": {
+      "cc": 86,
+      "position": 123
+    },
+    "Delay_Mix": {
+      "cc": 87,
+      "position": 124
+    },
+    "Delay_Feedback": {
+      "cc": 88,
+      "position": 132
+    },
+    "Compressor_Threshold": {
+      "cc": 89,
+      "position": 135
+    },
+    "Compressor_Gain": {
+      "cc": 90,
+      "position": 139
+    },
+    "FilterFX_Mix": {
+      "cc": 91,
+      "position": 141
+    },
+    "FilterFX_Cutoff": {
+      "cc": 92,
+      "position": 143
+    },
+    "FilterFX_Resonance": {
+      "cc": 93,
+      "position": 144
+    },
+    "Hyper_Mix": {
+      "cc": 94,
+      "position": 147
+    },
+    "Hyper_Rate": {
+      "cc": 95,
+      "position": 148
+    },
+    "Dimension_Size": {
+      "cc": 96,
+      "position": 152
+    },
+    "Dimension_Mix": {
+      "cc": 97,
+      "position": 153
+    }
+  },
+  "note": "92 parameters mapped. Avoid CC0,1,7,10,11,32 (Ableton intercepts/reserved).",
+  "mmp_file": "AbletonMCP.mmp",
+  "total_params": 92,
+  "blocked_ccs": [
+    0,
+    1,
+    7,
+    10,
+    11,
+    32
+  ]
+}
